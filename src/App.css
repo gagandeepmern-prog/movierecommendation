@@ -1,0 +1,48 @@
+.App {
+  text-align: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Input box styling */
+.search-box {
+  padding: 10px;
+  width: 300px;
+  border-radius: 5px;
+  border: 1px solid #f0b2b2;
+  margin-bottom: 20px;
+}
+
+/* ✅ Correct movie list grid */
+#movielist {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px; /* space between cards */
+  max-width: 900px; /* controls how many per row */
+  margin: 0 auto;
+}
+
+/* ✅ Each movie card */
+#poster {
+  width: 200px;
+  border: 1px solid #6b6b6b;
+  border-radius: 8px;
+  padding: 10px;
+  background-color: #ebebeb;
+  text-align: center;
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Hover effect for UI enhancement */
+#poster:hover {
+  transform: scale(1.05);
+}
+
+/* Poster image style */
+#poster img {
+  width: 100%;
+  border-radius: 5px;
+  height: 300px;
+  object-fit: cover;
+}
